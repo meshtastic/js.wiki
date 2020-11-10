@@ -1,2 +1,2 @@
 # Links
-[API Documentation](https://thepoweroftwo.github.io/meshtastic.js)
+[API Documentation](https://js.meshtastic.org)
